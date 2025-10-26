@@ -1,0 +1,14 @@
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\bin\Debug\net8.0\notaMedia.alura.exe
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\bin\Debug\net8.0\notaMedia.alura.deps.json
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\bin\Debug\net8.0\notaMedia.alura.runtimeconfig.json
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\bin\Debug\net8.0\notaMedia.alura.dll
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\bin\Debug\net8.0\notaMedia.alura.pdb
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\notaMedia.alura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\notaMedia.alura.AssemblyInfoInputs.cache
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\notaMedia.alura.AssemblyInfo.cs
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\notaMedia.alura.csproj.CoreCompileInputs.cache
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\notaMedia.alura.dll
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\refint\notaMedia.alura.dll
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\notaMedia.alura.pdb
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\notaMedia.alura.genruntimeconfig.cache
+C:\Users\pesso.000\source\repos\notaMedia.alura\notaMedia.alura\obj\Debug\net8.0\ref\notaMedia.alura.dll
